@@ -1,0 +1,10 @@
+[project]
+name = "collections-strategy-engine"
+version = "0.1.0"
+description = "Command-file driven collections strategy and allocation engine (PS-154)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
